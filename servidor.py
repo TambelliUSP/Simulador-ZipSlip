@@ -130,8 +130,8 @@ def extrair_seguro(dados_zip, destino):
                 resultados.append((nome, "BLOQUEADO - fora do destino previsto"))
                 continue
             # -----------------------------------------------------------
-            os.makedirs(os.path.dirname(caminho_destino), exist_ok=True)
-            with open(caminho_destino, "wb") as f:
+            os.makedirs(os.path.dirname(caminho_real), exist_ok=True)
+            with open(caminho_real, "wb") as f:
                 f.write(z.read(nome))
             resultados.append((nome, os.path.realpath(caminho_destino)))
     return resultados
