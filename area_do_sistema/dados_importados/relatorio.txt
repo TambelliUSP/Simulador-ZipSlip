@@ -1,0 +1,2 @@
+Relatorio de importacao legitima.
+Este arquivo foi extraido corretamente dentro do destino previsto.
